@@ -1,3 +1,3 @@
-<img width="450" height="201" alt="1000500734" src="https://github.com/user-attachments/assets/321dba94-e9ab-496f-af90-365bec9206df" /> [![Hits](https://hits.sh/github.com/willythesillybilly/hits.svg?style=plastic&label=cookies%20eaten&color=b16600&labelColor=007ec6&logo=cookiecutter)](https://hits.sh/github.com/willythesillybilly/hits/)
+<img width="2264" height="3000" alt="1000502001" src="https://github.com/user-attachments/assets/f3412690-2159-4ba5-ab82-35a78ffa2eb7" />
 
-![1000500503](https://github.com/user-attachments/assets/f1dcd923-56ec-4e1b-97b1-90f76fc9be75) <img width="325" height="42" alt="1000500502" src="https://github.com/user-attachments/assets/d6911d72-18fb-40e7-93be-99885c5d59f6" /> ![1000500504](https://github.com/user-attachments/assets/f0c7a6d6-2aee-4a7d-9513-d8db9a06515c)
+<div align="center"> <a href="https://hits.sh/github.com/willythesillybilly/hits/"><img alt="Hits" src="https://hits.sh/github.com/willythesillybilly/hits.svg?style=plastic&label=Cookies%20eaten&color=688C97&labelColor=1EB6DD&logo=Cookiecutter"/></a>
